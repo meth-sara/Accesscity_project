@@ -1,0 +1,9 @@
+
+{
+  "name": "AccessCity - Accessible Navigation & Hazard Detection",
+  "description": "A WCAG AAA compliant navigation app featuring real-time AI hazard detection, voice feedback, and high-contrast mapping for users with disabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
